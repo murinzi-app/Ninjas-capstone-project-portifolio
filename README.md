@@ -29,6 +29,7 @@ The application focuses on improving project organization, simplifying task mana
 | JavaScript | Functionality and DOM manipulation |
 | Local Storage (if implemented) | Persistent browser-side data storage |
 | Git & GitHub | Version control and collaboration |
+|Figma template https://www.figma.com/design/a3rLDq6frRVDGAY5DLbdH0/Portfolio-website-template--Community-?node-id=0-1&p=f&t=prAAFHsMwis2b8X1-0
 
 ## Project Structure
 
@@ -46,7 +47,7 @@ Ninjas-capstone-project-portfolio/
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/murinzi-app/Ninjas-capstone-project-portifolio.git
 ```
 
 ### 2. Navigate to the Project Directory
