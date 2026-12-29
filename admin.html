@@ -1,5 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portifolio Admin Dashboard</title>
+</head>
 
-<!-- =========================
+<body>
+
+    <!-- =========================
      ADMIN LOGIN
 ========================== -->
 
@@ -245,8 +254,114 @@
                 </form>
 
             </section>
+
+            <!-- =========================
+                 ABOUT MANAGEMENT 
+            ========================== -->
+
+            <section class="admin-card" id="aboutSection">
+
+                <h2>About Me Management</h2>
+
+                <form id="aboutForm" novalidate>
+
+                    <label>About Subtitle</label>
+
+                    <input type="text" name="aboutSubtitle">
+
+                    <small data-error="aboutSubtitle"></small>
+
+
+                    <label>About Description</label>
+
+                    <textarea name="aboutDescription"></textarea>
+
+                    <small data-error="aboutDescription"></small>
+
+
+                    <label>Signature</label>
+
+                    <input type="text" name="signature">
+
+                    <small data-error="signature"></small>
+
+
+                    <label>Twitter URL</label>
+
+                    <input type="text" name="twitter">
+
+                    <small data-error="twitter"></small>
+
+
+                    <label>Instagram URL</label>
+
+                    <input type="text" name="instagram">
+
+                    <small data-error="instagram"></small>
+
+
+                    <label>Facebook URL</label>
+
+                    <input type="text" name="facebook">
+
+                    <small data-error="facebook"></small>
+
+
+                    <button type="submit">UPDATE ABOUT</button>
+
+                </form>
+
+            </section>
+
+
+
+            <!-- =========================
+                 PERSONAL DETAILS 
+            ========================== -->
+
+            <section class="admin-card" id="detailsSection">
+
+                <h2>Personal Information</h2>
+
+                <p class="help-text">
+                    Add information such as age, address, residence,
+                    phone and email.
+                </p>
+
+                <form id="detailForm" novalidate>
+
+                    <label>Information Label</label>
+
+                    <input type="text" name="label"
+                           placeholder="Example: Age">
+
+                    <small data-error="label"></small>
+
+
+                    <label>Information Value</label>
+
+                    <input type="text" name="value"
+                           placeholder="Example: 25">
+
+                    <small data-error="value"></small>
+
+
+                    <button type="submit">ADD INFORMATION</button>
+
+                </form>
+
+
+                <h3>Existing Information</h3>
+
+                <div id="detailsList"></div>
+
+            </section>
         </main>
  
     </div>
+
+
+
+
 </body>
 </html>
