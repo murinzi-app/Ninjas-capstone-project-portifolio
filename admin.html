@@ -254,109 +254,148 @@
                 </form>
 
             </section>
+ <!-- =========================
+     ABOUT MANAGEMENT
+========================== -->
 
-            <!-- =========================
-                 ABOUT MANAGEMENT 
-            ========================== -->
+<section class="admin-card" id="aboutSection">
 
-            <section class="admin-card" id="aboutSection">
+    <h2>About Me Management</h2>
 
-                <h2>About Me Management</h2>
+    <p>
+        Manage the information visitors see in your About Me section.
+        Keep your introduction clear and professional.
+    </p>
 
-                <form id="aboutForm" novalidate>
+    <form id="aboutForm" novalidate>
 
-                    <label>About Subtitle</label>
+        <label>About Subtitle</label>
 
-                    <input type="text" name="aboutSubtitle">
+        <input
+            type="text"
+            name="aboutSubtitle"
+            placeholder="Discover More About Me"
+        >
 
-                    <small data-error="aboutSubtitle"></small>
-
-
-                    <label>About Description</label>
-
-                    <textarea name="aboutDescription"></textarea>
-
-                    <small data-error="aboutDescription"></small>
-
-
-                    <label>Signature</label>
-
-                    <input type="text" name="signature">
-
-                    <small data-error="signature"></small>
+        <small data-error="aboutSubtitle"></small>
 
 
-                    <label>Twitter URL</label>
+        <label>About Description</label>
 
-                    <input type="text" name="twitter">
+        <textarea
+            name="aboutDescription"
+            placeholder="Write a short introduction about yourself, your background, experience, and professional interests..."
+        ></textarea>
 
-                    <small data-error="twitter"></small>
-
-
-                    <label>Instagram URL</label>
-
-                    <input type="text" name="instagram">
-
-                    <small data-error="instagram"></small>
+        <small data-error="aboutDescription"></small>
 
 
-                    <label>Facebook URL</label>
+        <label>Signature</label>
 
-                    <input type="text" name="facebook">
+        <input
+            type="text"
+            name="signature"
+            placeholder="Ex:Ninjas"
+        >
 
-                    <small data-error="facebook"></small>
-
-
-                    <button type="submit">UPDATE ABOUT</button>
-
-                </form>
-
-            </section>
+        <small data-error="signature"></small>
 
 
+        <label>Twitter URL</label>
 
-            <!-- =========================
-                 PERSONAL DETAILS 
-            ========================== -->
+        <input
+            type="url"
+            name="twitter"
+            placeholder="https://twitter.com"
+        >
 
-            <section class="admin-card" id="detailsSection">
-
-                <h2>Personal Information</h2>
-
-                <p class="help-text">
-                    Add information such as age, address, residence,
-                    phone and email.
-                </p>
-
-                <form id="detailForm" novalidate>
-
-                    <label>Information Label</label>
-
-                    <input type="text" name="label"
-                           placeholder="Example: Age">
-
-                    <small data-error="label"></small>
+        <small data-error="twitter"></small><br><br>
 
 
-                    <label>Information Value</label>
+        <label>Instagram URL</label>  
 
-                    <input type="text" name="value"
-                           placeholder="Example: 25">
+        <input
+            type="url"
+            name="instagram"
+            placeholder="https://instagram.com/"
+        >
 
-                    <small data-error="value"></small>
-
-
-                    <button type="submit">ADD INFORMATION</button>
-
-                </form>
+        <small data-error="instagram"></small>
 
 
-                <h3>Existing Information</h3>
+        <label>Facebook URL</label>
 
-                <div id="detailsList"></div>
+        <input
+            type="url"
+            name="facebook"
+            placeholder="https://facebook.com/"
+        >
 
-            </section>
-        </main>
+        <small data-error="facebook"></small>
+
+
+        <button type="submit">
+            UPDATE ABOUT
+        </button>
+
+    </form>
+
+</section>
+
+
+
+<!-- =========================
+     PERSONAL DETAILS
+========================== -->
+
+<section class="admin-card" id="detailsSection">
+
+    <h2>Personal Information</h2>
+
+    <p class="help-text">
+        Add and manage important personal information displayed
+        on your portfolio, such as your age, location, phone number,
+        email address, and residence.
+    </p>
+
+    <form id="detailForm" novalidate>
+
+        <label>Information Label</label>
+
+        <input
+            type="text"
+            name="label"
+            placeholder="Ex:Phone ,Age , Email"
+        >
+
+        <small data-error="label"></small>
+
+
+        <label>Information Value</label>
+
+        <input
+            type="text"
+            name="value"
+            placeholder="Ex: +250 788 000 000"
+        >
+
+        <small data-error="value"></small>
+
+
+        <button type="submit">
+            ADD INFORMATION
+        </button>
+
+       </form>
+
+
+       <h3>Existing Information</h3>
+
+       <div id="detailsList"></div>
+
+      </section>
+      
+  </main>
  
     </div>
 
