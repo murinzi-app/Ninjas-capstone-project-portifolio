@@ -1,0 +1,116 @@
+
+<!-- =========================
+     ADMIN LOGIN
+========================== -->
+
+<section class="login-container" id="loginContainer">
+
+    <div class="login-box">
+
+        <h1>Admin Login</h1>
+
+        <p>Login to manage your portfolio</p>
+
+        <form id="loginForm" novalidate>
+
+            <label>Username</label>
+
+            <input type="text" id="username"
+                   placeholder="Enter username">
+
+            <small id="usernameError"></small>
+
+
+            <label>Password</label>
+
+            <input type="password" id="password"
+                   placeholder="Enter password">
+
+            <small id="passwordError"></small>
+
+            <!-- SHOW LOGIN PASSWORD -->
+
+            <label class="show-password">
+                <input type="checkbox" id="showPassword">
+                Show Password
+            </label>
+
+
+            <button type="submit">LOGIN</button>
+
+        </form>
+
+
+        <a href="#" id="forgotPasswordLink">
+            Forgot Password?
+        </a>
+
+        <a href="index.html">← Back to Website</a>
+
+    </div>
+
+
+    <!-- =========================
+         FORGOT PASSWORD FORM
+    ========================== -->
+
+    <div class="login-box" id="forgotPasswordBox" hidden>
+
+        <h1>Reset Password</h1>
+
+        <p>Verify your account to create a new password.</p>
+
+        <form id="forgotPasswordForm" novalidate>
+
+            <label>Admin Username</label>
+
+            <input type="text" name="recoveryUsername"
+                   placeholder="Enter your username">
+
+            <small data-error="recoveryUsername"></small>
+
+
+            <label>Recovery Code</label>
+
+            <input type="password" name="recoveryCode"
+                   placeholder="Enter recovery code">
+
+            <small data-error="recoveryCode"></small>
+
+
+            <label>New Password</label>
+
+            <input type="password" name="newPassword"
+                   placeholder="Enter new password">
+
+            <small data-error="newPassword"></small>
+
+
+            <label>Confirm New Password</label>
+
+            <input type="password" name="confirmPassword"
+                   placeholder="Confirm new password">
+
+            <small data-error="confirmPassword"></small>
+
+
+            <!-- SHOW RESET PASSWORDS -->
+
+            <label class="show-password">
+                <input type="checkbox" id="showResetPassword">
+                Show Passwords
+            </label>
+
+
+            <button type="submit">RESET PASSWORD</button>
+
+        </form>
+
+
+        <a href="#" id="backToLogin">
+            ← Back to Login
+        </a>
+
+    </div>
+
+</section>
