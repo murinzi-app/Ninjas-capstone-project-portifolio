@@ -1,0 +1,252 @@
+
+<!-- =========================
+     ADMIN LOGIN
+========================== -->
+
+<section class="login-container" id="loginContainer">
+
+    <div class="login-box">
+
+        <h1>Admin Login</h1>
+
+        <p>Login to manage your portfolio</p>
+
+        <form id="loginForm" novalidate>
+
+            <label>Username</label>
+
+            <input type="text" id="username"
+                   placeholder="Enter username">
+
+            <small id="usernameError"></small>
+
+
+            <label>Password</label>
+
+            <input type="password" id="password"
+                   placeholder="Enter password">
+
+            <small id="passwordError"></small>
+
+            <!-- SHOW LOGIN PASSWORD -->
+
+            <label class="show-password">
+                <input type="checkbox" id="showPassword">
+                Show Password
+            </label>
+
+
+            <button type="submit">LOGIN</button>
+
+        </form>
+
+
+        <a href="#" id="forgotPasswordLink">
+            Forgot Password?
+        </a>
+
+        <a href="index.html">← Back to Website</a>
+
+    </div>
+
+
+    <!-- =========================
+         FORGOT PASSWORD FORM
+    ========================== -->
+
+    <div class="login-box" id="forgotPasswordBox" hidden>
+
+        <h1>Reset Password</h1>
+
+        <p>Verify your account to create a new password.</p>
+
+        <form id="forgotPasswordForm" novalidate>
+
+            <label>Admin Username</label>
+
+            <input type="text" name="recoveryUsername"
+                   placeholder="Enter your username">
+
+            <small data-error="recoveryUsername"></small>
+
+
+            <label>Recovery Code</label>
+
+            <input type="password" name="recoveryCode"
+                   placeholder="Enter recovery code">
+
+            <small data-error="recoveryCode"></small>
+
+
+            <label>New Password</label>
+
+            <input type="password" name="newPassword"
+                   placeholder="Enter new password">
+
+            <small data-error="newPassword"></small>
+
+
+            <label>Confirm New Password</label>
+
+            <input type="password" name="confirmPassword"
+                   placeholder="Confirm new password">
+
+            <small data-error="confirmPassword"></small>
+
+
+            <!-- SHOW RESET PASSWORDS -->
+
+            <label class="show-password">
+                <input type="checkbox" id="showResetPassword">
+                Show Passwords
+            </label>
+
+
+            <button type="submit">RESET PASSWORD</button>
+
+        </form>
+
+
+        <a href="#" id="backToLogin">
+            ← Back to Login
+        </a>
+
+    </div>
+
+</section>
+
+
+    <!-- =========================
+         ADMIN DASHBOARD
+    ========================== -->
+
+    <div class="dashboard" id="dashboard" hidden>
+
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <h2>MY ADMIN</h2>
+
+            <p>MANAGEMENT</p>
+
+            <a href="#overview">Dashboard</a>
+
+            <a href="#profileSection">Profile</a>
+
+            <a href="#aboutSection">About Me</a>
+
+            <a href="#detailsSection">Personal Details</a>
+
+            <a href="#skillsSection">Skills</a>
+
+            <a href="#projectsSection">Projects</a>
+
+            <a href="#servicesSection">Services</a>
+
+            <a href="#accountSection">Account Settings</a>
+
+            <a href="index.html" target="_blank">View Website</a>
+
+            <button id="logoutButton">LOGOUT</button>
+
+        </aside>
+
+
+
+        <!-- MAIN DASHBOARD --> 
+
+        <main class="dashboard-content">
+
+
+            <!-- HEADER -->
+
+            <header class="dashboard-header" id="overview">
+
+                <div>
+
+                    <h1>Portfolio Dashboard</h1>
+
+                    <p>Welcome! Manage your personal portfolio here.</p>
+
+                </div>
+
+                <span class="admin-label">ADMIN</span>
+
+            </header>
+
+
+            <div id="message"></div>
+
+
+            <!-- =========================
+                 PROFILE MANAGEMENT 
+            ========================== -->
+
+            <section class="admin-card" id="profileSection">
+
+                <h2>Profile Information</h2>
+
+                <form id="profileForm" novalidate>
+
+                    <label>Full Name</label>
+
+                    <input type="text" name="name">
+
+                    <small data-error="name"></small>
+
+
+                    <label>Hero Description</label>
+
+                    <textarea name="description"></textarea>
+
+                    <small data-error="description"></small>
+
+
+                    <label>Availability</label>
+
+                    <input type="text" name="availability">
+
+                    <small data-error="availability"></small>
+
+
+                    <label>Statistics Number</label>
+
+                    <input type="text" name="statNumber">
+
+                    <small data-error="statNumber"></small>
+
+
+                    <label>Statistics Description</label>
+
+                    <input type="text" name="statDescription">
+
+                    <small data-error="statDescription"></small>
+
+
+                    <label>Profile Image URL</label>
+
+                    <input type="text" name="image"
+                           placeholder="images/profile.jpg">
+
+                    <small data-error="image"></small>
+
+
+                    <label>CV Download URL</label>
+
+                    <input type="text" name="cv">
+
+                    <small data-error="cv"></small>
+
+
+                    <button type="submit">UPDATE PROFILE</button>
+
+                </form>
+
+            </section>
+        </main>
+ 
+    </div>
+</body>
+</html>
