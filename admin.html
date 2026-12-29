@@ -114,3 +114,139 @@
     </div>
 
 </section>
+
+
+    <!-- =========================
+         ADMIN DASHBOARD
+    ========================== -->
+
+    <div class="dashboard" id="dashboard" hidden>
+
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <h2>MY ADMIN</h2>
+
+            <p>MANAGEMENT</p>
+
+            <a href="#overview">Dashboard</a>
+
+            <a href="#profileSection">Profile</a>
+
+            <a href="#aboutSection">About Me</a>
+
+            <a href="#detailsSection">Personal Details</a>
+
+            <a href="#skillsSection">Skills</a>
+
+            <a href="#projectsSection">Projects</a>
+
+            <a href="#servicesSection">Services</a>
+
+            <a href="#accountSection">Account Settings</a>
+
+            <a href="index.html" target="_blank">View Website</a>
+
+            <button id="logoutButton">LOGOUT</button>
+
+        </aside>
+
+
+
+        <!-- MAIN DASHBOARD --> 
+
+        <main class="dashboard-content">
+
+
+            <!-- HEADER -->
+
+            <header class="dashboard-header" id="overview">
+
+                <div>
+
+                    <h1>Portfolio Dashboard</h1>
+
+                    <p>Welcome! Manage your personal portfolio here.</p>
+
+                </div>
+
+                <span class="admin-label">ADMIN</span>
+
+            </header>
+
+
+            <div id="message"></div>
+
+
+            <!-- =========================
+                 PROFILE MANAGEMENT 
+            ========================== -->
+
+            <section class="admin-card" id="profileSection">
+
+                <h2>Profile Information</h2>
+
+                <form id="profileForm" novalidate>
+
+                    <label>Full Name</label>
+
+                    <input type="text" name="name">
+
+                    <small data-error="name"></small>
+
+
+                    <label>Hero Description</label>
+
+                    <textarea name="description"></textarea>
+
+                    <small data-error="description"></small>
+
+
+                    <label>Availability</label>
+
+                    <input type="text" name="availability">
+
+                    <small data-error="availability"></small>
+
+
+                    <label>Statistics Number</label>
+
+                    <input type="text" name="statNumber">
+
+                    <small data-error="statNumber"></small>
+
+
+                    <label>Statistics Description</label>
+
+                    <input type="text" name="statDescription">
+
+                    <small data-error="statDescription"></small>
+
+
+                    <label>Profile Image URL</label>
+
+                    <input type="text" name="image"
+                           placeholder="images/profile.jpg">
+
+                    <small data-error="image"></small>
+
+
+                    <label>CV Download URL</label>
+
+                    <input type="text" name="cv">
+
+                    <small data-error="cv"></small>
+
+
+                    <button type="submit">UPDATE PROFILE</button>
+
+                </form>
+
+            </section>
+        </main>
+ 
+    </div>
+</body>
+</html>
