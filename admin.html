@@ -1,5 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portifolio Admin Dashboard</title>
+</head>
 
-<!-- =========================
+<body>
+
+    <!-- =========================
      ADMIN LOGIN
 ========================== -->
 
@@ -245,8 +254,153 @@
                 </form>
 
             </section>
-        </main>
+ <!-- =========================
+     ABOUT MANAGEMENT
+========================== -->
+
+<section class="admin-card" id="aboutSection">
+
+    <h2>About Me Management</h2>
+
+    <p>
+        Manage the information visitors see in your About Me section.
+        Keep your introduction clear and professional.
+    </p>
+
+    <form id="aboutForm" novalidate>
+
+        <label>About Subtitle</label>
+
+        <input
+            type="text"
+            name="aboutSubtitle"
+            placeholder="Discover More About Me"
+        >
+
+        <small data-error="aboutSubtitle"></small>
+
+
+        <label>About Description</label>
+
+        <textarea
+            name="aboutDescription"
+            placeholder="Write a short introduction about yourself, your background, experience, and professional interests..."
+        ></textarea>
+
+        <small data-error="aboutDescription"></small>
+
+
+        <label>Signature</label>
+
+        <input
+            type="text"
+            name="signature"
+            placeholder="Ex:Ninjas"
+        >
+
+        <small data-error="signature"></small>
+
+
+        <label>Twitter URL</label>
+
+        <input
+            type="url"
+            name="twitter"
+            placeholder="https://twitter.com"
+        >
+
+        <small data-error="twitter"></small><br><br>
+
+
+        <label>Instagram URL</label>  
+
+        <input
+            type="url"
+            name="instagram"
+            placeholder="https://instagram.com/"
+        >
+
+        <small data-error="instagram"></small>
+
+
+        <label>Facebook URL</label>
+
+        <input
+            type="url"
+            name="facebook"
+            placeholder="https://facebook.com/"
+        >
+
+        <small data-error="facebook"></small>
+
+
+        <button type="submit">
+            UPDATE ABOUT
+        </button>
+
+    </form>
+
+</section>
+
+
+
+<!-- =========================
+     PERSONAL DETAILS
+========================== -->
+
+<section class="admin-card" id="detailsSection">
+
+    <h2>Personal Information</h2>
+
+    <p class="help-text">
+        Add and manage important personal information displayed
+        on your portfolio, such as your age, location, phone number,
+        email address, and residence.
+    </p>
+
+    <form id="detailForm" novalidate>
+
+        <label>Information Label</label>
+
+        <input
+            type="text"
+            name="label"
+            placeholder="Ex:Phone ,Age , Email"
+        >
+
+        <small data-error="label"></small>
+
+
+        <label>Information Value</label>
+
+        <input
+            type="text"
+            name="value"
+            placeholder="Ex: +250 788 000 000"
+        >
+
+        <small data-error="value"></small>
+
+
+        <button type="submit">
+            ADD INFORMATION
+        </button>
+
+       </form>
+
+
+       <h3>Existing Information</h3>
+
+       <div id="detailsList"></div>
+
+      </section>
+      
+  </main>
  
     </div>
+
+
+
+
 </body>
 </html>
