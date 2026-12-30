@@ -397,6 +397,112 @@
        <div id="detailsList"></div>
 
       </section>
+
+            <!-- =========================
+                 SKILLS MANAGEMENT 
+            ========================== -->
+
+            <section class="admin-card" id="skillsSection">
+
+                <h2>Skills Management</h2>
+
+                <form id="skillForm" novalidate>
+
+                    <label>Skill Name</label>
+
+                    <input type="text" name="name"
+                           placeholder="Example: HTML">
+
+                    <small data-error="name"></small>
+
+
+                    <label>Skill Percentage</label>
+
+                    <input type="number" name="percentage"
+                           min="0" max="100"
+                           placeholder="Example: 90">
+
+                    <small data-error="percentage"></small>
+
+
+                    <button type="submit">ADD SKILL</button>
+
+                </form>
+
+
+                <h3>Existing Skills</h3>
+
+                <div id="skillsList"></div>
+
+            </section>
+
+
+
+            <!-- =========================
+                 PROJECT MANAGEMENT 
+            ========================== -->
+
+            <section class="admin-card" id="projectsSection">
+
+                <h2>Portfolio Project Management</h2>
+
+                <p class="help-text">
+                    Add your projects here. They will automatically
+                    appear in the public portfolio.
+                </p>
+
+                <form id="projectForm" novalidate>
+
+                    <label>Project Title</label>
+
+                    <input type="text" name="title"
+                           placeholder="Example: E-commerce Website">
+
+                    <small data-error="title"></small>
+
+
+                    <label>Project Description</label>
+
+                    <textarea name="description"
+                              placeholder="Describe your project"></textarea>
+
+                    <small data-error="description"></small>
+
+
+                    <label>Project Image URL</label>
+
+                    <input type="text" name="image"
+                           placeholder="images/project1.jpg">
+
+                    <small data-error="image"></small>
+
+
+                    <label>Project Link</label>
+
+                    <input type="text" name="link"
+                           placeholder="https://example.com">
+
+                    <small data-error="link"></small>
+
+
+                    <button type="submit" id="projectSubmitButton">
+                        ADD PROJECT
+                    </button>
+
+                    <button type="button" id="cancelProjectEdit"
+                            class="cancel-button" hidden>
+                        CANCEL EDIT
+                    </button>
+
+                </form>
+
+
+                <h3>Existing Projects</h3>
+
+                <div id="projectsList"></div>
+
+            </section>
+
       
   </main>
  
