@@ -123,7 +123,7 @@ textarea {
 
 #forgotPasswordBox {
     width: 380px;
-    max-width: 100%;
+    max-width: 30%;
 }
 
 #forgotPasswordBox form {
@@ -139,7 +139,7 @@ textarea {
 }
 
 #forgotPasswordBox input {
-    width: 100%;
+    width: 30%;
     padding: 12px;
     border: 1px solid #ccc;
     border-radius: 7px;
@@ -329,7 +329,7 @@ textarea {
     border: 1px solid #ccc;
     border-radius: 7px;
     outline: none;
-    width: 100%;
+    width: 30%;
 }
 
 .admin-card input:focus,
@@ -369,6 +369,7 @@ textarea {
     cursor: pointer;
     font-weight: bold;
     margin-top: 12px;
+    width: 13%;
 }
 
 .admin-card form button:hover {
@@ -379,5 +380,55 @@ textarea {
     background: #777;
 }
 
+/* =========================
+   MANAGED ITEMS
+========================= */
+
+.admin-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 12px;
+    background: #fff;
+}
+
+.admin-item strong {
+    color: #084b45;
+}
+
+.admin-item p {
+    color: #666;
+    font-size: 13px;
+    margin-top: 5px;
+    overflow-wrap: anywhere;
+}
+
+.item-actions {
+    display: flex;
+    gap: 7px;
+    flex-shrink: 0;
+}
+
+.admin-item button {
+    border: none;
+    padding: 9px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.edit-button {
+    background: #e3f1ed;
+    color: #084b45;
+}
+
+.delete-button {
+    background: #ffe8e5;
+    color: #c0392b;
+}
 
 
