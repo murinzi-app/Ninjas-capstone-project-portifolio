@@ -1,6 +1,7 @@
-/* =========================
-   GENERAL SETTINGS
-========================= */
+
+/* =====================================================
+   1. GENERAL SETTINGS
+===================================================== */
 
 * {
     margin: 0;
@@ -25,9 +26,9 @@ textarea {
 }
 
 
-/* =========================
-   LOGIN PAGE
-========================= */
+/* =====================================================
+   2. LOGIN PAGE
+===================================================== */
 
 .login-container {
     min-height: 100vh;
@@ -35,11 +36,13 @@ textarea {
     align-items: center;
     justify-content: center;
     background: #084b45;
+    padding: 20px;
 }
 
 .login-box {
     background: white;
     width: 380px;
+    max-width: 100%;
     padding: 35px;
     border-radius: 15px;
     box-shadow: 0 5px 20px #0002;
@@ -101,8 +104,10 @@ textarea {
     color: #084b45;
 }
 
-/* additional css */
-/* FORGOT PASSWORD LINK */
+
+/* =====================================================
+   3. FORGOT PASSWORD
+===================================================== */
 
 #forgotPasswordLink,
 #backToLogin {
@@ -119,11 +124,9 @@ textarea {
     text-decoration: underline;
 }
 
-/* RESET PASSWORD FORM */
-
 #forgotPasswordBox {
     width: 380px;
-    max-width: 30%;
+    max-width: 100%;
 }
 
 #forgotPasswordBox form {
@@ -156,9 +159,10 @@ textarea {
     margin-top: 12px;
 }
 
-/* checkbox */
 
-/* SHOW PASSWORD CHECKBOX */
+/* =====================================================
+   4. SHOW PASSWORD CHECKBOX
+===================================================== */
 
 .show-password {
     display: flex;
@@ -180,12 +184,9 @@ textarea {
 }
 
 
-
-
-
-/* =========================
-   DASHBOARD LAYOUT
-========================= */
+/* =====================================================
+   5. DASHBOARD LAYOUT
+===================================================== */
 
 .dashboard {
     display: flex;
@@ -220,6 +221,7 @@ textarea {
     padding: 13px;
     border-radius: 7px;
     font-size: 14px;
+    transition: background 0.3s ease;
 }
 
 .sidebar a:hover {
@@ -236,10 +238,14 @@ textarea {
     margin-top: 20px;
 }
 
+.sidebar button:hover {
+    background: #08796d;
+}
 
-/* =========================
-   MAIN CONTENT
-========================= */
+
+/* =====================================================
+   6. MAIN CONTENT
+===================================================== */
 
 .dashboard-content {
     flex: 1;
@@ -253,6 +259,7 @@ textarea {
     align-items: center;
     justify-content: space-between;
     margin-bottom: 25px;
+    gap: 15px;
 }
 
 .dashboard-header h1 {
@@ -275,9 +282,9 @@ textarea {
 }
 
 
-/* =========================
-   ADMIN CARDS
-========================= */
+/* =====================================================
+   7. ADMIN CARDS
+===================================================== */
 
 .admin-card {
     background: white;
@@ -285,6 +292,7 @@ textarea {
     border-radius: 12px;
     margin-bottom: 25px;
     box-shadow: 0 4px 15px #0000000b;
+    min-width: 0;
 }
 
 .admin-card h2 {
@@ -307,9 +315,10 @@ textarea {
 }
 
 
-/* =========================
-   FORMS
-========================= */
+/* =====================================================
+   8. ADMIN FORMS
+   ORIGINAL INPUT DIMENSIONS PRESERVED
+===================================================== */
 
 .admin-card form {
     display: flex;
@@ -322,6 +331,8 @@ textarea {
     font-weight: bold;
     margin-top: 8px;
 }
+
+/* Original input and textarea styling */
 
 .admin-card input,
 .admin-card textarea {
@@ -344,7 +355,9 @@ textarea {
 }
 
 
-/* INLINE VALIDATION */
+/* =====================================================
+   9. INLINE VALIDATION
+===================================================== */
 
 .admin-card small {
     color: #d93025;
@@ -358,7 +371,10 @@ textarea {
 }
 
 
-/* BUTTONS */
+/* =====================================================
+   10. FORM BUTTONS
+   ORIGINAL BUTTON WIDTH PRESERVED
+===================================================== */
 
 .admin-card form button {
     background: #084b45;
@@ -380,9 +396,10 @@ textarea {
     background: #777;
 }
 
-/* =========================
-   MANAGED ITEMS
-========================= */
+
+/* =====================================================
+   11. MANAGED ITEMS
+===================================================== */
 
 .admin-item {
     display: flex;
@@ -432,3 +449,245 @@ textarea {
 }
 
 
+/* =====================================================
+   12. DARK ADMIN FOOTER
+===================================================== */
+
+.admin-footer {
+    background: #092c28;
+    color: #ffffff;
+    padding: 25px 30px;
+    margin-top: 35px;
+    border-radius: 10px;
+    border-top: 3px solid #08796d;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    box-shadow: 0 5px 18px #00000020;
+}
+
+.admin-footer p {
+    color: #b8cbc7;
+    font-size: 13px;
+    letter-spacing: 0.3px;
+}
+
+.admin-footer strong {
+    color: #ffffff;
+}
+
+.admin-footer a {
+    display: inline-block;
+    background: #084b45;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 12px 20px;
+    border: 1px solid #348f85;
+    border-radius: 7px;
+    transition: all 0.3s ease;
+}
+
+.admin-footer a:hover {
+    background: #08796d;
+    border-color: #08796d;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px #00000030;
+}
+
+.admin-footer a:active {
+    transform: scale(0.96);
+    box-shadow: none;
+}
+
+.admin-footer a:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}
+
+
+/* =====================================================
+   13. TABLET RESPONSIVENESS
+   Screens up to 1024px
+===================================================== */
+
+@media screen and (max-width: 1024px) {
+
+    .sidebar {
+        width: 220px;
+        min-width: 220px;
+        padding: 20px 12px;
+    }
+
+    .dashboard-content {
+        padding: 25px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 25px;
+    }
+
+    .admin-card {
+        padding: 20px;
+    }
+
+    .admin-item {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* =====================================================
+   14. MOBILE RESPONSIVENESS
+   Screens up to 768px
+===================================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* Stack sidebar and main content */
+
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        padding: 20px;
+        gap: 8px;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 10px;
+    }
+
+    .sidebar a {
+        padding: 11px;
+    }
+
+    .sidebar button {
+        margin-top: 10px;
+    }
+
+    /* Main content */
+
+    .dashboard-content {
+        width: 100%;
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .dashboard-header h1 {
+        font-size: 23px;
+    }
+
+    /* Admin cards */
+
+    .admin-card {
+        padding: 18px;
+        overflow-wrap: break-word;
+    }
+
+    /* Managed items */
+
+    .admin-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .item-actions {
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    /* Footer */
+
+    .admin-footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 15px;
+    }
+
+    .admin-footer p {
+        line-height: 1.7;
+    }
+
+    .admin-footer a {
+        width: 100%;
+        text-align: center;
+    }
+
+}
+
+
+/* =====================================================
+   15. SMALL MOBILE RESPONSIVENESS
+   Screens up to 480px
+===================================================== */
+
+@media screen and (max-width: 480px) {
+
+    .login-box {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    #forgotPasswordBox {
+        width: 100%;
+    }
+
+    .dashboard-content {
+        padding: 12px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 21px;
+    }
+
+    .admin-card {
+        padding: 15px;
+    }
+
+    .admin-card h2 {
+        font-size: 19px;
+    }
+
+    .admin-item {
+        padding: 12px;
+    }
+
+    .item-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .item-actions button {
+        width: 100%;
+    }
+
+    .admin-footer {
+        padding: 20px 12px;
+    }
+
+}
+
+
+/* =====================================================
+   16. ACCESSIBILITY
+===================================================== */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #348f85;
+    outline-offset: 3px;
+}
