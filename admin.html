@@ -525,13 +525,75 @@
             </section>
 
 
+<!-- =========================
+                 ADMIN ACCOUNT SETTINGS  
+            ========================== -->
 
-  </main>
- 
+            <section class="admin-card" id="accountSection">
+
+                <h2>Admin Account Settings</h2>
+
+                <p class="help-text">
+                    Change your admin username and password whenever
+                    you want.
+                </p>
+
+                <form id="accountForm" novalidate>
+
+                    <label>New Username</label>
+
+                    <input type="text" name="newUsername"
+                           placeholder="Enter new username">
+
+                    <small data-error="newUsername"></small>
+
+
+                    <label>New Password</label>
+
+                    <input type="password" name="newPassword"
+                           placeholder="Enter new password">
+
+                    <small data-error="newPassword"></small>
+
+
+                    <label>Confirm New Password</label>
+
+                    <input type="password" name="confirmPassword"
+                           placeholder="Confirm new password">
+
+                    <small data-error="confirmPassword"></small>
+
+
+                    <label>Current Password</label>
+
+                    <input type="password" name="currentPassword"
+                           placeholder="Enter current password">
+
+                    <small data-error="currentPassword"></small>
+
+
+                    <button type="submit">UPDATE LOGIN DETAILS</button>
+
+                </form>
+
+            </section>
+
+
+            <footer class="admin-footer">
+
+                <p>Portfolio Administration Panel</p>
+
+                <a href="index.html">Return to Portfolio</a>
+
+            </footer>
+
+        </main>
+
     </div>
 
 
-
+    <script src="admin.js"></script>
 
 </body>
+
 </html>
