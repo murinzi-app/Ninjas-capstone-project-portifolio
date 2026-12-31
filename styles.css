@@ -245,3 +245,400 @@ a {
     border-radius: 50%;
     transform: rotate(-13deg);
 }
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-section {
+    position: relative;
+    z-index: 3;
+    padding: 48px 5.4% 55px;
+    background: white;
+}
+
+.about-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+}
+
+.about-left h2 {
+    font-size: 34px;
+    margin-bottom: 14px;
+}
+
+.about-left > p {
+    font-size: 19px;
+}
+
+.social-download {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 76px;
+    margin-left: 8px;
+}
+
+.download-button {
+    background: #071c1a;
+    color: white;
+    padding: 14px 23px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+.social {
+    width: 33px;
+    height: 33px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    border: 1px solid #555;
+}
+
+.twitter {
+    background: #1f2324;
+}
+
+.instagram {
+    background: linear-gradient(45deg, #ffbd31, #e1306c, #8134af);
+}
+
+.facebook {
+    background: #1877f2;
+}
+
+.about-right {
+    padding-top: 7px;
+    max-width: 430px;
+}
+
+.about-right > p:first-child {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.signature {
+    font-family: cursive;
+    font-style: italic;
+    font-size: 39px;
+    text-align: center;
+    margin-top: 15px;
+    transform: rotate(-8deg);
+}
+
+
+/* =========================
+   PERSONAL DETAILS
+========================= */
+
+.about-bottom {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    margin-top: 38px;
+}
+
+.personal-information {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.detail-row {
+    min-height: 49px;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: center;
+    text-align: center;
+    font-size: 14px;
+}
+
+.detail-row:nth-child(odd) {
+    border: 1px solid #999;
+    border-radius: 30px;
+    background: #f8f8fb;
+}
+
+.detail-row strong,
+.detail-row span {
+    font-weight: bold;
+}
+
+
+/* =========================
+   SKILLS
+========================= */
+
+.skills-container {
+    border: 3px solid #9686b8;
+    border-radius: 18px;
+    padding: 18px 12px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.skill-card {
+    height: 130px;
+    border: 7px solid #358f86;
+    border-right-color: #064b45;
+    border-radius: 22px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.skill-card:nth-child(even) {
+    border-color: #064b45;
+    border-left-color: #358f86;
+}
+
+.skill-card h3 {
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+.skill-card p {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   PORTFOLIO PROJECTS
+========================= */
+
+.projects-section {
+    padding: 65px 5.4%;
+    background: #f8faf9;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2,
+.simple-section h2 {
+    font-size: 32px;
+    color: #084b45;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #777;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #00000012;
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.project-info {
+    padding: 20px;
+}
+
+.project-info h3 {
+    color: #084b45;
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #666;
+}
+
+.project-info a {
+    display: inline-block;
+    margin-top: 15px;
+    background: #084b45;
+    color: white;
+    padding: 10px 17px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+
+/* =========================
+   SIMPLE SECTIONS
+========================= */
+
+.simple-section {
+    text-align: center;
+    padding: 55px 5%;
+}
+
+.simple-section p {
+    color: #666;
+    margin: 12px 0;
+}
+
+.simple-section a {
+    color: #08796d;
+    font-weight: bold;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    padding: 22px 5.4%;
+    background: #084b45;
+    color: white;
+    text-align: center;
+    font-size: 13px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media(max-width: 1000px) {
+
+    .navbar {
+        padding: 10px 3%;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .navbar nav {
+        gap: 13px;
+    }
+
+    .hero-image-container img {
+        width: 330px;
+        height: 350px;
+    }
+
+    .stat-card {
+        left: -8%;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width: 650px) {
+
+    .navbar {
+        justify-content: space-between;
+    }
+
+    .navbar nav {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .cv-button {
+        display: none;
+    }
+
+    .hero {
+        height: 800px;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        padding-top: 60px;
+    }
+
+    .hello {
+        font-size: 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 38px;
+    }
+
+    .hero-buttons {
+        margin-top: 30px;
+        flex-wrap: wrap;
+    }
+
+    .hero-image-container {
+        height: 350px;
+        margin-top: 25px;
+    }
+
+    .profile-image {
+        width: 290px;
+        height: 290px;
+    }
+
+    .stat-card {
+        left: 0;
+        top: 65%;
+    }
+
+    .hero-wave {
+        bottom: -200px;
+    }
+
+    .about-top,
+    .about-bottom {
+        grid-template-columns: 1fr;
+    }
+
+    .about-right {
+        margin-top: 30px;
+    }
+
+    .social-download {
+        margin-top: 35px;
+        flex-wrap: wrap;
+    }
+
+    .about-bottom {
+        margin-top: 35px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer {
+        line-height: 1.7;
+    }
+
+}
